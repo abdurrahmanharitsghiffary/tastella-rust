@@ -1,0 +1,11 @@
+[package]
+name = "tastella_settings"
+version = "0.1.0"
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
+config = "0.15.7"
+serde.workspace = true
+tracing.workspace = true
+dotenv.workspace = true

@@ -1,0 +1,9 @@
+[package]
+name = "tastella_worker"
+version = "0.1.0"
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
+apalis.workspace = true
+apalis-redis.workspace = true

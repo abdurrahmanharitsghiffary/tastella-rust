@@ -1,0 +1,11 @@
+architecture-beta
+    group api(cloud)[API]
+
+    service db(database)[Postgres] in api
+    service server(server)[Server] in api
+    service redis(database)[Redis] in api
+    service worker(server)[Worker] in api
+
+    db:L -- R:server
+    redis:T -- B:server
+    worker:T -- B:redis

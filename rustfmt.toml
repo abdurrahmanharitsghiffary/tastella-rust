@@ -1,0 +1,7 @@
+style_edition = "2024"
+edition = "2024"
+enum_discrim_align_threshold = 30
+fn_params_layout = "Vertical"
+struct_field_align_threshold = 50
+struct_lit_single_line = false
+use_field_init_shorthand = true
